@@ -13,4 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: npm ci
+      - run: npm run build:vendor
+      - run: node tests/vendor/test-png.cjs
       - run: sh tests/run-portable.sh
