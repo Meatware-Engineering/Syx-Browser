@@ -6,7 +6,8 @@ LWJGL calls to WebGL 2 and Web Audio. This is not desktop video streaming.
 
 **A purchased, locally installed copy of the game is required.**
 [Buy Songs of Syx on Steam](https://store.steampowered.com/app/1162750/Songs_of_Syx/).
-No game JAR, graphics, music, saves or patched game binaries are distributed here.
+No game JAR, standalone game assets, music, saves or patched game binaries are
+distributed here.
 This project is not affiliated with or endorsed by Gamatron AB or Leaning Technologies.
 
 ## Beta status
@@ -124,5 +125,11 @@ vendor bundle have **not** been verified because package-registry access was una
 - `tests/`: regression checks, Java probes, and fixtures.
 - `diagnostics/`: optional browser experiments, separate from the normal launch.
 
-See [third-party notes](THIRD_PARTY_NOTICES.md). The project source is published
-for inspection; no blanket license for game code or third-party runtimes is implied.
+## License
+
+The [MIT License](LICENSE) applies only to original Syx Browser code, scripts,
+and documentation for which the project holds copyright.
+
+Songs of Syx, game images (including the screenshot above) and other game
+materials, CheerpJ, and third-party code and dependencies are excluded from the
+project's MIT grant. See [Third-party notices](THIRD_PARTY_NOTICES.md) for details.
